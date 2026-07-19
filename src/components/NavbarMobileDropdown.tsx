@@ -8,13 +8,20 @@ const NavbarMobileDropdown = ({}) => {
   const [isOpenProjectsMenu, setIsOpenProjectsMenu] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
+  const handleOpenMainMenu = () => {
+    if (isOpenProjectsMenu) setIsOpenProjectsMenu(false);
+    if (isOpenServicesMenu) setIsOpenServicesMenu(false);
+
+    setIsOpen((prev) => !prev);
+  };
+
   return (
     <>
       <img
         id={styles["hamburger-icon"]}
         src={mobileMenuIcon}
         alt="Menu"
-        onClick={() => setIsOpen((prev) => !prev)}
+        onClick={handleOpenMainMenu}
       />
       <nav
         className={`${styles[`navbar-dropdown`]} ${isOpen ? styles["display"] : ""}`}

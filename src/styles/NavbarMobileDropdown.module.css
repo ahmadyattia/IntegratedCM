@@ -4,6 +4,7 @@
   top: 100%;
   left: 0;
   visibility: hidden;
+  z-index: 999;
 }
 
 #hamburger-icon {
@@ -28,6 +29,7 @@
   margin: 0;
   border-top: 3px solid var(--primary-color-orange);
   cursor: pointer;
+  background-color: white;
 }
 
 .navbar-links li {
