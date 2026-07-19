@@ -1,0 +1,11 @@
+.mid-page-img {
+  height: 30vh;
+  width: 100vw;
+  object-fit: cover;
+}
+
+@media (width > 750px) {
+  .mid-page-img {
+    height: 60vh;
+  }
+}
