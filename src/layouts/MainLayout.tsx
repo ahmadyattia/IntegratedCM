@@ -1,13 +1,5 @@
-import Navbar from "./Navbar";
-
 const MainLayout = () => {
-  return (
-    <div>
-      <header>
-        <Navbar />
-      </header>
-    </div>
-  );
+  return <div></div>;
 };
 
 export default MainLayout;
