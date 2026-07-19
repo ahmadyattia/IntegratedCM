@@ -1,2 +1,12 @@
 :root {
+  box-sizing: border-box;
+  --body-font: "serenity";
+  --headline-font: "helvetica hue";
+
+  --primary-color-orange: #f58029;
+  --primary-color-blue: #0c4269;
+}
+
+body {
+  margin: 0;
 }
