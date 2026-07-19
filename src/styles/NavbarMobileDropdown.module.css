@@ -1,0 +1,54 @@
+.navbar-dropdown {
+  width: 100%;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  visibility: hidden;
+}
+
+#hamburger-icon {
+  cursor: pointer;
+  width: 1.8rem;
+  aspect-ratio: 1 / 1;
+}
+
+.navbar-dropdown hr {
+  margin: 0 1.25rem;
+  border-top: 0;
+}
+
+.display {
+  visibility: visible !important;
+  height: auto !important;
+}
+
+.navbar-links {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  border-top: 3px solid var(--primary-color-orange);
+  cursor: pointer;
+}
+
+.navbar-links li {
+  font-family: var(--body-font);
+  padding: 1.25rem;
+}
+
+.li-dropdown {
+  border-top: 3px solid var(--primary-color-orange);
+  padding: 0 !important;
+  margin: 0 1.25rem;
+  visibility: hidden;
+  height: 0;
+}
+
+.li-dropdown-links {
+  list-style-type: none;
+  padding: 0;
+}
+
+.center-icon {
+  display: flex;
+  align-items: center;
+}
