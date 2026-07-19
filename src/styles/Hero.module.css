@@ -1,0 +1,49 @@
+.hero {
+  /* background-image: url("../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg"); */
+  /* background-size: cover; */
+  width: 100vw;
+  position: relative;
+  height: 60vh;
+}
+
+.hero-bg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.hero-body {
+  width: 75%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%) translateX(-50%);
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-body h1 {
+  max-width: fit-content;
+  font-family: var(--headline-font);
+  font-size: 2rem;
+  margin: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero-body p {
+  max-width: fit-content;
+  font-family: var(--body-font);
+  background-color: rgba(0, 0, 0, 0.4);
+  margin: 12px 0;
+  font-size: 1.25rem;
+}
+
+/* desktop */
+@media (width > 750px) {
+  .hero {
+    height: 100vh;
+  }
+}
