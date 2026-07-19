@@ -1,0 +1,42 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 46px 0;
+}
+
+.header {
+  color: var(--primary-color-blue);
+  font-family: var(--headline-font);
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1rem;
+  padding: 1.25rem 2rem;
+}
+
+.services-grid div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.services-grid div img {
+  width: 32px;
+  height: 32px;
+}
+
+.services-grid div p {
+  color: var(--primary-color-blue);
+  font-family: var(--body-font);
+  font-size: 1.25rem;
+  width: 100%;
+  margin: 7px 0;
+}
