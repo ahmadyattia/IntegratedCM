@@ -23,14 +23,14 @@
 .services-grid div {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+
   align-items: center;
   text-align: center;
 }
 
 .services-grid div img {
-  width: 32px;
-  height: 32px;
+  width: 40px;
+  aspect-ratio: 1 / 1;
 }
 
 .services-grid div p {
@@ -39,4 +39,5 @@
   font-size: 1.25rem;
   width: 100%;
   margin: 7px 0;
+  font-weight: 600;
 }

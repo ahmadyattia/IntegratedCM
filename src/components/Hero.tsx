@@ -1,4 +1,5 @@
-import HeroBg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg";
+// import HeroBg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg";
+import HeroBg from "../assets/images/—Pngtree—arc welding in construction area_15513769.png";
 import styles from "../styles/Hero.module.css";
 import CTABtn from "./CTABtn";
 
@@ -11,7 +12,7 @@ const Hero = () => {
         alt="Construction background"
       />
       <div className={styles["hero-body"]}>
-        <h1>Commercial and Healthcare Construction</h1>
+        <h1>Experience and Expertise in Construction</h1>
         <p>Reduce costs and liability. Increase efficiency and assurance.</p>
         <CTABtn name="Contact Us" />
       </div>

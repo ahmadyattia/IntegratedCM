@@ -30,13 +30,13 @@
   font-family: var(--headline-font);
   font-size: 2rem;
   margin: 0;
-  background-color: rgba(0, 0, 0, 0.4);
+  text-shadow: 0 2px 8px rgba(0, 0, 0);
 }
 
 .hero-body p {
   max-width: fit-content;
   font-family: var(--body-font);
-  background-color: rgba(0, 0, 0, 0.4);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 1);
   margin: 12px 0;
   font-size: 1.25rem;
 }
