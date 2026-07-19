@@ -1,7 +1,7 @@
 :root {
   box-sizing: border-box;
   --body-font: "serenity";
-  --headline-font: "helvetica hue";
+  --headline-font: "helvetica";
 
   --primary-color-orange: #f58029;
   --primary-color-blue: #0c4269;
@@ -9,4 +9,9 @@
 
 body {
   margin: 0;
+}
+
+@font-face {
+  font-family: "serenity";
+  src: url("/src/assets/fonts/fonnts.com-Serenity_Medium.otf");
 }
