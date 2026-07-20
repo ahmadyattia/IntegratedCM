@@ -3,6 +3,7 @@ import ServicesHomepage from "../components/ServicesHomepage";
 import Navbar from "../layouts/Navbar";
 import midPageImg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg";
 import styles from "../styles/Home.module.css";
+import WeCareAboutYourProject from "../components/WeCareAboutYourProject";
 
 const Home = () => {
   return (
@@ -13,7 +14,12 @@ const Home = () => {
       <main>
         <Hero />
         <ServicesHomepage />
-        <img className={styles["mid-page-img"]} src={midPageImg} />
+        <img
+          className={styles["mid-page-img"]}
+          src={midPageImg}
+          alt="Construction background"
+        />
+        <WeCareAboutYourProject />
       </main>
     </div>
   );
