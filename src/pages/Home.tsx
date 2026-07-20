@@ -4,6 +4,7 @@ import Navbar from "../layouts/Navbar";
 import midPageImg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg";
 import styles from "../styles/Home.module.css";
 import WeCareAboutYourProject from "../components/WeCareAboutYourProject";
+import AffiliationsHomepage from "../components/AffiliationsHomepage";
 
 const Home = () => {
   return (
@@ -20,6 +21,7 @@ const Home = () => {
           alt="Construction background"
         />
         <WeCareAboutYourProject />
+        <AffiliationsHomepage />
       </main>
     </div>
   );

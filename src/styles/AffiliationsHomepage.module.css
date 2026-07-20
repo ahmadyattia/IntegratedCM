@@ -1,0 +1,49 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem 0;
+  background-color: #ebebeb;
+  padding: 1.5rem 0;
+}
+
+.header {
+  color: var(--primary-color-blue);
+  font-family: var(--headline-font);
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.affiliations {
+  display: grid;
+  grid-template-columns: max-content;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+@media (width > 46.875em) {
+  .affiliations {
+    grid-template-columns: repeat(3, max-content);
+    gap: 8rem;
+  }
+}
+
+.affiliate1,
+.affiliate2,
+.affiliate3 {
+  margin: 0 auto;
+  max-width: 100vw; /* for zooming */
+}
+
+.affiliate1 {
+  width: 6rem;
+}
+
+.affiliate2 {
+  width: 8rem;
+}
+
+.affiliate3 {
+  width: 4rem;
+}
