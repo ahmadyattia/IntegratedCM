@@ -5,6 +5,7 @@ import midPageImg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.
 import styles from "../styles/Home.module.css";
 import WeCareAboutYourProject from "../components/WeCareAboutYourProject";
 import AffiliationsHomepage from "../components/AffiliationsHomepage";
+import Testimonials from "../components/Testimonials";
 
 const Home = () => {
   return (
@@ -22,6 +23,7 @@ const Home = () => {
         />
         <WeCareAboutYourProject />
         <AffiliationsHomepage />
+        <Testimonials />
       </main>
     </div>
   );
