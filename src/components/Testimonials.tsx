@@ -39,7 +39,7 @@ const Testimonials = () => {
           <article
             className={styles["testimonial"]}
             style={{
-              minWidth: isMobile ? "calc(100% - 0.2rem)" : "calc(50% - 0.2rem)",
+              minWidth: isMobile ? "calc(100% - 0.4rem)" : "calc(50% - 0.4rem)",
             }}
           >
             <div>
@@ -62,7 +62,7 @@ const Testimonials = () => {
           <article
             className={styles["testimonial"]}
             style={{
-              minWidth: isMobile ? "calc(100% - 0.2rem)" : "calc(50% - 0.2rem)",
+              minWidth: isMobile ? "calc(100% - 0.4rem)" : "calc(50% - 0.4rem)",
             }}
           >
             <div>
@@ -85,7 +85,7 @@ const Testimonials = () => {
           <article
             className={styles["testimonial"]}
             style={{
-              minWidth: isMobile ? "calc(100% - 0.2rem)" : "calc(50% - 0.2rem)",
+              minWidth: isMobile ? "calc(100% - 0.4rem)" : "calc(50% - 0.4rem)",
             }}
           >
             <div>
@@ -108,7 +108,7 @@ const Testimonials = () => {
           <article
             className={styles["testimonial"]}
             style={{
-              minWidth: isMobile ? "calc(100% - 0.2rem)" : "calc(50% - 0.2rem)",
+              minWidth: isMobile ? "calc(100% - 0.4rem)" : "calc(50% - 0.4rem)",
             }}
           >
             <div>

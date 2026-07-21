@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 2rem 0;
+  margin: 2rem 0 0 0;
 }
 
 .header {
@@ -21,7 +21,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 0.75rem 2rem;
+  margin: 0.75rem 2rem 0 2rem;
   max-width: 100vw;
   overflow: hidden;
 }
@@ -40,7 +40,7 @@
   background-color: #ebebeb;
   border-radius: 5px;
   padding: 1.5rem;
-  margin: 0 0.1rem;
+  margin: 0 0.2rem;
   color: white;
   background-color: var(--primary-color-blue);
   /* min-width inline */

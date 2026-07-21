@@ -9,3 +9,9 @@
     height: 60vh;
   }
 }
+
+.h-line {
+  border: 2px solid var(--primary-color-orange);
+  width: 8vw;
+  margin: 1rem auto;
+}

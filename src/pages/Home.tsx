@@ -25,6 +25,7 @@ const Home = () => {
         <WeCareAboutYourProject />
         <AffiliationsHomepage />
         <Testimonials />
+        <div className={styles["h-line"]}></div>
         <ContactForm />
       </main>
     </div>
