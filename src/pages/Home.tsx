@@ -7,6 +7,7 @@ import WeCareAboutYourProject from "../components/WeCareAboutYourProject";
 import AffiliationsHomepage from "../components/AffiliationsHomepage";
 import Testimonials from "../components/Testimonials";
 import ContactForm from "../components/ContactForm";
+import Footer from "../layouts/Footer";
 
 const Home = () => {
   return (
@@ -27,6 +28,7 @@ const Home = () => {
         <Testimonials />
         <div className={styles["h-line"]}></div>
         <ContactForm />
+        <Footer />
       </main>
     </div>
   );
