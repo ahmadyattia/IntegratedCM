@@ -6,6 +6,7 @@ import styles from "../styles/Home.module.css";
 import WeCareAboutYourProject from "../components/WeCareAboutYourProject";
 import AffiliationsHomepage from "../components/AffiliationsHomepage";
 import Testimonials from "../components/Testimonials";
+import ContactForm from "../components/ContactForm";
 
 const Home = () => {
   return (
@@ -24,6 +25,7 @@ const Home = () => {
         <WeCareAboutYourProject />
         <AffiliationsHomepage />
         <Testimonials />
+        <ContactForm />
       </main>
     </div>
   );
