@@ -4,9 +4,30 @@
   top: 100%;
   left: 0;
   z-index: 999;
-  height: 0;
+  /* height: 0; */
+  /* overflow: hidden; */
+  /* transition: height 0.5s; */
+}
+
+/* for animation */
+.navbar-dropdown,
+.li-dropdown {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s;
   overflow: hidden;
-  transition: height 0.5s;
+}
+
+/* for animation */
+.navbar-links,
+.li-dropdown-links {
+  min-height: 0;
+}
+
+/* for animation */
+.display {
+  border-top: 3px solid var(--primary-color-orange) !important;
+  grid-template-rows: 1fr !important;
 }
 
 #hamburger-icon {
@@ -21,16 +42,12 @@
   border-top: 0;
 }
 
-.display {
-  height: auto !important;
-  border-top: 3px solid var(--primary-color-orange) !important;
-}
-
 .navbar-links {
   list-style-type: none;
   padding: 0;
   margin: 0;
   border-top: 0;
+
   cursor: pointer;
   background-color: white;
 }
@@ -43,11 +60,7 @@
 .li-dropdown {
   padding: 0 !important;
   margin: 0 1.25rem;
-  /* visibility: hidden; */
-  height: 0;
-  overflow: hidden;
   border-top: 0;
-  transition: height 0.5s;
 }
 
 .li-dropdown-links {

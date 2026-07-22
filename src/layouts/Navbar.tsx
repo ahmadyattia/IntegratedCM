@@ -40,7 +40,10 @@ const Navbar = () => {
       {!isMobile && (
         <ol id={styles["navbar-links"]}>
           <li>Home</li>
-          <li onClick={handleOpenServicesMenu}>
+          <li
+            className={styles["dropdown-tab"]}
+            onClick={handleOpenServicesMenu}
+          >
             <div className={styles["center-icon"]}>
               <span>Services</span>
               <img src={downwardArrow} alt="menu" />
@@ -48,17 +51,19 @@ const Navbar = () => {
             <ol
               className={`${styles["li-dropdown-links"]} ${isOpenServicesMenu ? styles["display"] : ""}`}
             >
-              <li>Specialty Services</li>
-              <hr />
-              <li>Commercial Construction</li>
-              <hr />
-              <li>Healthcare Construction</li>
-              <hr />
-              <li>Construction Management</li>
-              <hr />
-              <li>Design and Build</li>
-              <hr />
-              <li>Consulting</li>
+              <div className={styles["dropdown-tab"]}>
+                <li>Specialty Services</li>
+                <hr />
+                <li>Commercial Construction</li>
+                <hr />
+                <li>Healthcare Construction</li>
+                <hr />
+                <li>Construction Management</li>
+                <hr />
+                <li>Design and Build</li>
+                <hr />
+                <li>Consulting</li>
+              </div>
             </ol>
           </li>
           <li onClick={handleOpenProjectsMenu}>
@@ -69,9 +74,11 @@ const Navbar = () => {
             <ol
               className={`${styles["li-dropdown-links"]} ${isOpenProjectsMenu ? styles["display"] : ""}`}
             >
-              <li>Healthcare</li>
-              <hr />
-              <li>Commercial</li>
+              <div className={styles["dropdown-tab"]}>
+                <li>Healthcare</li>
+                <hr />
+                <li>Commercial</li>
+              </div>
             </ol>
           </li>
           <li>About</li>
