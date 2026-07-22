@@ -14,7 +14,9 @@ const Hero = () => {
         alt="Construction background"
       />
       <div className={styles["hero-body"]}>
-        <h1>Experience and Expertise in Construction</h1>
+        <h1>
+          Expertise and Experience in Commercial and Healthcare Construction
+        </h1>
         <p>Reduce costs and liability. Increase efficiency and assurance.</p>
         <CTABtn name="Contact Us" />
       </div>
