@@ -1,5 +1,7 @@
 // import HeroBg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg";
-import HeroBg from "../assets/images/—Pngtree—arc welding in construction area_15513769.png";
+// import HeroBg from "../assets/images/—Pngtree—arc welding in construction area_15513769.png";
+import HeroBg from "../assets/images/christopher-burns-8KfCR12oeUM-unsplash.jpg";
+
 import styles from "../styles/Hero.module.css";
 import CTABtn from "./CTABtn";
 

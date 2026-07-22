@@ -1,10 +1,11 @@
 import styles from "../styles/ContactForm.module.css";
 import CTABtn from "./CTABtn";
+import Header from "./Header";
 
 const ContactForm = () => {
   return (
     <section className={styles["section"]}>
-      <h1 className={styles["header"]}>Contact Us</h1>
+      <Header name="Contact Us" />
       <form action="">
         <div>
           <label htmlFor="name">

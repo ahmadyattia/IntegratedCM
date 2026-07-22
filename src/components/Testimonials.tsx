@@ -4,11 +4,13 @@ import forwardArrow from "../assets/icons/chevron_forward_20dp_F58029_FILL0_wght
 import testimonialIcon from "../assets/icons/comment_20dp_F58029_FILL0_wght400_GRAD0_opsz20.svg";
 import useMediaQuery from "../hooks/useMediaQuery";
 import { useState } from "react";
+import Header from "./Header";
 
 const Testimonials = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const isMobile = useMediaQuery("(max-width: 750px)");
 
+  console.log(currentIndex);
   const slidesCount = isMobile ? 4 : 2;
 
   const handleSlidingBackward = () => {
@@ -25,7 +27,7 @@ const Testimonials = () => {
 
   return (
     <section className={styles["section"]}>
-      <h1 className={styles["header"]}>Testimonials</h1>
+      <Header name="Testimonials" />
 
       <div className={styles["wrapper"]}>
         <div
@@ -130,14 +132,16 @@ const Testimonials = () => {
           </article>
         </div>
         <div className={styles["arrows-wrapper"]}>
-          <button
+          <div
             id="back-btn"
-            disabled={currentIndex === 0}
             onClick={handleSlidingBackward}
             className={styles["arrows"]}
           >
             <img src={backwardArrow} alt="Slide backward" />
-          </button>
+          </div>
+          <span>
+            {currentIndex + 1} / {slidesCount}
+          </span>
           <div
             id="next-btn"
             onClick={handleSlidingForward}

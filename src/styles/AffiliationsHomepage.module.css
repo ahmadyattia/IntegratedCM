@@ -2,16 +2,9 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 2rem 0;
+  margin: 1.5rem 0;
   background-color: #ebebeb;
   padding: 1.5rem 0;
-}
-
-.header {
-  color: var(--primary-color-blue);
-  font-family: var(--headline-font);
-  font-size: 1.5rem;
-  margin: 0;
 }
 
 .affiliations {

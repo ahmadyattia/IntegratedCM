@@ -10,6 +10,8 @@
 
   --primary-color-orange: #f58029;
   --primary-color-blue: #0c4269;
+
+  interpolate-size: allow-keywords;
 }
 
 body {

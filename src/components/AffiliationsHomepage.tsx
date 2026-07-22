@@ -2,11 +2,12 @@ import affiliateLogo1 from "../assets/logos/affiliate-1-copy.png";
 import affiliateLogo2 from "../assets/logos/affiliate-2.png";
 import affiliateLogo3 from "../assets/logos/affiliate-3.png";
 import styles from "../styles/AffiliationsHomepage.module.css";
+import Header from "./Header";
 
 const AffiliationsHomepage = () => {
   return (
     <section className={styles["section"]}>
-      <h1 className={styles["header"]}>Trusted By & Affiliated With</h1>
+      <Header name="Trusted By & Affiliated With" />
       <div className={styles["affiliations"]}>
         <img
           className={styles["affiliate1"]}
